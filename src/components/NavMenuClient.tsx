@@ -12,7 +12,7 @@ const emptySubscribe = () => () => {};
 
 const NAV_LINKS = [
   { num: "01", href: "/", label: "Home" },
-  { num: "02", href: "/tournaments", label: "Events" },
+  { num: "02", href: "/tournaments", label: "Tournament's" },
   { num: "03", href: "/accommodations", label: "Accommodations" },
   { num: "04", href: "/sponsors", label: "Sponsors" },
   { num: "05", href: "/register", label: "Register Team" },

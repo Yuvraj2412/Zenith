@@ -98,7 +98,7 @@ export default function HomePage() {
                 href="/tournaments"
                 className="group inline-flex items-center justify-center gap-2.5 rounded-md bg-[#E86C1F] px-7 py-3.5 text-xs font-bold uppercase tracking-[0.14em] text-white shadow-md transition-colors duration-200 hover:bg-[#D45F15] sm:py-4"
               >
-                Explore Events
+                Explore Tournament&apos;s
                 <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
               </Link>
               <Link
@@ -145,7 +145,7 @@ export default function HomePage() {
             <div className="px-4 py-3.5 sm:px-6 sm:py-4">
               <p className="label !text-[0.58rem] text-[#38BDF8]">Location</p>
               <p className="mt-0.5 font-display text-sm font-medium text-white sm:text-lg">
-                IIST, Kerala
+                IIST, Tvm,Kerala
               </p>
             </div>
           </div>
@@ -203,7 +203,7 @@ export default function HomePage() {
                         </span>
                       </div>
                       <h3 className="mt-4 font-display text-lg font-bold uppercase tracking-wider text-white">
-                        Events
+                        Tournament&apos;s
                       </h3>
                       <p className="mt-1.5 text-xs leading-relaxed text-blue-100/80">
                         View all sports, prize pools, fees, squad rules, and
@@ -211,7 +211,7 @@ export default function HomePage() {
                       </p>
                     </div>
                     <span className="mt-5 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#E86C1F]">
-                      Open Events
+                      Open Tournament&apos;s
                       <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1.5" />
                     </span>
                   </Link>
@@ -461,8 +461,8 @@ export default function HomePage() {
                       <p className="label !text-[0.58rem] text-[#38BDF8]">
                         State
                       </p>
-                      <p className="mt-1 font-display text-xl font-medium text-white sm:text-2xl">
-                        Kerala
+                      <p className="mt-1 font-display text-base font-medium text-white sm:text-xl">
+                        Tvm,Kerala
                       </p>
                     </div>
                   </div>
@@ -603,7 +603,7 @@ export default function HomePage() {
                       href="/tournaments"
                       className="transition hover:text-[#E86C1F]"
                     >
-                      Tournaments &amp; Rules
+                      Tournament&apos;s &amp; Rules
                     </Link>
                   </li>
                   <li>

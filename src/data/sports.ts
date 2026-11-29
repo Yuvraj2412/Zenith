@@ -56,11 +56,15 @@ export const FEST_INFO = {
   ],
   distinguishedLeaders: [
     "Dr. APJ Abdul Kalam",
+    "Dr. K. Sivan",
     "Dr. S. Somanath",
     "Dr. V. Narayanan",
     "Dr. BN Suresh",
     "Dr. S. Unnikrishnan Nair",
     "Dr. Dipankar Banerjee",
+    "Dr. D. Sam Dayala Dev",
+    "Dr. V. K. Dadhwal",
+    "Dr. K. S. Dasgupta",
   ],
 };
 

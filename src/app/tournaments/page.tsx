@@ -54,7 +54,7 @@ export default function TournamentsPage() {
                 Inter-College Athletics Roster
               </p>
               <h1 className="mt-2 font-display text-2xl font-extrabold uppercase leading-[1.1] tracking-wider text-white sm:text-5xl">
-                The <span className="text-[#E86C1F]">Tournaments</span> Arena
+                The <span className="text-[#E86C1F]">Tournament&apos;s</span> Arena
               </h1>
               <p className="mt-4 max-w-xl text-sm leading-relaxed text-blue-50/90 sm:text-base">
                 Inspect rules, division fees, squad limits, and prize breakdowns
