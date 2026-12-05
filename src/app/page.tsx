@@ -136,7 +136,7 @@ export default function HomePage() {
             </div>
             <div className="px-4 py-3.5 sm:px-6 sm:py-4">
               <p className="label !text-[0.58rem] text-[#38BDF8]">
-                Match Format
+                Match Formats
               </p>
               <p className="mt-0.5 font-display text-sm font-medium text-white sm:text-lg">
                 League &amp; Knockout
@@ -395,23 +395,13 @@ export default function HomePage() {
                       Indian Institute of Space Science and Technology (IIST)
                     </h2>
                     <p className="mt-4 text-sm leading-relaxed text-blue-50/90 sm:text-base">
-                      Located in Valiamala, Thiruvananthapuram, Kerala and
-                      founded in{" "}
+                      The Indian Institute of Space Science and Technology (IIST)
+                      is a premier academic institution dedicated to the study
+                      and research. It is located in Valiamala,
+                      Thiruvananthapuram, Kerala, and was established in{" "}
                       <span className="font-akira text-xs text-white">2007</span>{" "}
-                      under the Department of Space, Government of India, IIST
-                      works in close partnership with the Indian Space Research
-                      Organisation (ISRO).
-                    </p>
-                    <p className="mt-3 text-sm leading-relaxed text-blue-50/90 sm:text-base">
-                      Over{" "}
-                      <strong className="text-[#E86C1F]">
-                        <span className="font-akira text-xs">
-                          {FEST_INFO.isroAlumniCount}
-                        </span>{" "}
-                        IIST Alumni
-                      </strong>{" "}
-                      serve in ISRO, and ZENITH brings that same spirit of
-                      excellence to inter-college athletics.
+                      to promote higher education and research in space sciences,
+                      technology, and engineering.
                     </p>
 
                     {/* Notable Leaders */}
@@ -459,10 +449,10 @@ export default function HomePage() {
                     </div>
                     <div>
                       <p className="label !text-[0.58rem] text-[#38BDF8]">
-                        State
+                        Valiamala
                       </p>
                       <p className="mt-1 font-display text-base font-medium text-white sm:text-xl">
-                        Tvm,Kerala
+                        TVM
                       </p>
                     </div>
                   </div>
@@ -521,7 +511,7 @@ export default function HomePage() {
               <div className="space-y-4 lg:col-span-4">
                 <ZenithLogo light size="lg" showText />
                 <p className="text-sm leading-relaxed text-blue-100/80">
-                  Official inter-college sports championship of the{" "}
+                  Official inter-college sports festival of the{" "}
                   {FEST_INFO.institute}, Valiamala, Thiruvananthapuram, Kerala.
                 </p>
 
