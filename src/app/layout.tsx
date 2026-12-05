@@ -19,12 +19,9 @@ export const metadata: Metadata = {
   description:
     "Official sports portal for ZENITH 2027 — Indian Institute of Space Science and Technology (IIST) Inter-College Sports Fest. Explore Tournament's, register teams, and track verification.",
   icons: {
-    icon: [
-      { url: "/images/zenith-logo.png", type: "image/png" },
-      { url: "/favicon.png", type: "image/png" },
-    ],
-    shortcut: "/images/zenith-logo.png",
-    apple: "/images/zenith-logo.png",
+    icon: [{ url: "/favicon.png", type: "image/png" }],
+    shortcut: "/favicon.png",
+    apple: "/favicon.png",
   },
 };
 
