@@ -143,9 +143,9 @@ export default function HomePage() {
               </p>
             </div>
             <div className="px-4 py-3.5 sm:px-6 sm:py-4">
-              <p className="label !text-[0.58rem] text-[#38BDF8]">Location</p>
+              <p className="label !text-[0.58rem] text-[#38BDF8]">Valiamala</p>
               <p className="mt-0.5 font-display text-sm font-medium text-white sm:text-lg">
-                IIST, Tvm,Kerala
+                IIST, TVM, Kerala
               </p>
             </div>
           </div>
