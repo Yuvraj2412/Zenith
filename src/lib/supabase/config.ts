@@ -21,9 +21,9 @@ export function getSupabaseEnv() {
 
 export function getPaymentConfig() {
   return {
-    upiId: process.env.NEXT_PUBLIC_UPI_ID?.trim() || "zenith.iist@sbi",
+    upiId: process.env.NEXT_PUBLIC_UPI_ID?.trim() || "iistvaliamala@sbi",
     upiName:
-      process.env.NEXT_PUBLIC_UPI_NAME?.trim() || "ZENITH IIST SPORTS FEST",
+      process.env.NEXT_PUBLIC_UPI_NAME?.trim() || "INDIAN INSTITUTE OF SPACE",
     note:
       process.env.NEXT_PUBLIC_PAYMENT_NOTE?.trim() ||
       "Scan the UPI QR or pay to the UPI ID, then attach your payment screenshot below.",

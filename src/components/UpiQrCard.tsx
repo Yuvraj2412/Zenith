@@ -1,7 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import QRCode from "qrcode";
+import { useState } from "react";
 import { Check, Copy, QrCode } from "lucide-react";
 
 type Props = {
@@ -17,35 +16,8 @@ export function UpiQrCard({
   upiName,
   paymentNote,
   amountInr,
-  sportLabel,
 }: Props) {
-  const [qrDataUrl, setQrDataUrl] = useState<string>("");
   const [copied, setCopied] = useState(false);
-
-  const upiUri = `upi://pay?pa=${encodeURIComponent(upiId)}&pn=${encodeURIComponent(
-    upiName
-  )}&am=${amountInr}&cu=INR&tn=${encodeURIComponent(`ZENITH 2027 - ${sportLabel}`)}`;
-
-  useEffect(() => {
-    let cancelled = false;
-    QRCode.toDataURL(upiUri, {
-      width: 220,
-      margin: 2,
-      color: {
-        dark: "#0A1D37",
-        light: "#FFFFFF",
-      },
-    })
-      .then((url) => {
-        if (!cancelled) setQrDataUrl(url);
-      })
-      .catch(() => {
-        if (!cancelled) setQrDataUrl("");
-      });
-    return () => {
-      cancelled = true;
-    };
-  }, [upiUri]);
 
   async function copyUpi() {
     try {
@@ -73,16 +45,12 @@ export function UpiQrCard({
 
       <div className="mt-4 flex flex-col items-center gap-4 sm:flex-row sm:items-start">
         <div className="flex h-44 w-44 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white p-2 shadow-xs">
-          {qrDataUrl ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              src={qrDataUrl}
-              alt={`UPI QR code for ₹${amountInr}`}
-              className="h-full w-full object-contain"
-            />
-          ) : (
-            <div className="h-full w-full animate-pulse rounded-lg bg-slate-100" />
-          )}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/sbi-upi-qr.png"
+            alt={`UPI QR code for ${upiName} (₹${amountInr})`}
+            className="h-full w-full object-contain"
+          />
         </div>
 
         <div className="flex-1 space-y-3 text-center sm:text-left">
