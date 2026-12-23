@@ -21,7 +21,7 @@ export function getSupabaseEnv() {
 
 export function getPaymentConfig() {
   return {
-    upiId: process.env.NEXT_PUBLIC_UPI_ID?.trim() || "iistvaliamala@sbi",
+    upiId: "iistvaliamala@sbi",
     upiName:
       process.env.NEXT_PUBLIC_UPI_NAME?.trim() || "INDIAN INSTITUTE OF SPACE",
     note:
